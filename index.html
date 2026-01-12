@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurniawan Store - Toko Sepatu Modern</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        /* Style untuk background Daftar Harga dengan foto spesifik New Balance */
+        .price-bg {
+            background: linear-gradient(rgba(17, 24, 39, 0.8), rgba(17, 24, 39, 0.8)), 
+                        url('https://images.unsplash.com/photo-1636718281355-662705b63013?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .product-card:hover img {
+            transform: scale(1.1);
+        }
+        .transition-all {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-card shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-green-700">Kurniawan <span class="text-yellow-600">Store</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium text-gray-700">
+                    <a href="#home" class="hover:text-green-600 transition-all">Beranda</a>
+                    <a href="#koleksi" class="hover:text-green-600 transition-all">Koleksi</a>
+                    <a href="#harga" class="hover:text-green-600 transition-all">Daftar Harga</a>
+                    <a href="#kontak" class="hover:text-green-600 transition-all">Kontak</a>
+                </div>
+                <div>
+                    <a href="#koleksi" class="bg-green-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-green-700 transition-all shadow-md">Belanja</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center px-4 hero-bg text-white">
+        <div class="max-w-7xl mx-auto w-full">
+            <div class="md:w-2/3 space-y-6 text-center md:text-left">
+                <div class="inline-block bg-green-600 text-white px-4 py-1 rounded-full text-sm font-bold tracking-widest uppercase mb-4">
+                    Koleksi Terbaru 2024
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight drop-shadow-lg">
+                    Langkah Lebih Bergaya Bersama Kurniawan Store
+                </h1>
+                <p class="text-xl opacity-90 drop-shadow-md max-w-2xl leading-relaxed">
+                    Kami menghadirkan koleksi New Balance terlengkap dari referensi model terbaik. Temukan sepatu impian Anda di sini.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-6">
+                    <a href="#koleksi" class="bg-green-600 text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-green-700 hover:shadow-2xl transition-all text-center">Cek Koleksi</a>
+                    <a href="#harga" class="glass-card text-gray-900 px-10 py-4 rounded-xl font-bold text-lg hover:bg-white transition-all text-center">Lihat Harga</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Koleksi Produk Section -->
+    <section id="koleksi" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900">Katalog New Balance Terpopuler</h2>
+                <p class="text-gray-500 mt-4 text-lg">Inspirasi gaya dari seri-seri terbaik pilihan kolektor.</p>
+                <div class="w-24 h-1 bg-green-500 mx-auto mt-6"></div>
+            </div>
+
+            <!-- Grid Produk -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Produk 1 -->
+                <div class="product-card group bg-gray-50 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="https://images.soco.id/800-New-Balance.jpg.jpeg" alt="Sepatu New Balance Klasik Abu-abu" class="w-full h-full object-cover transition-all duration-500">
+                        <div class="absolute top-4 right-4 bg-green-600 text-white px-3 py-1 rounded-lg text-xs font-extrabold uppercase">Edisi Ikonik</div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="font-bold text-2xl mb-2">NB Classic 574 Grey</h4>
+                        <p class="text-gray-500 mb-6">Warna abu-abu khas New Balance yang legendaris, cocok untuk segala gaya.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-green-600 font-extrabold text-2xl">Rp 1.299.000</span>
+                            <button class="bg-gray-900 text-white px-6 py-2 rounded-xl hover:bg-green-600 transition-all font-bold">Beli</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 2 -->
+                <div class="product-card group bg-gray-50 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="https://images.soco.id/193-New-Balance-2.jpg.jpeg" alt="Sepatu New Balance 990v5" class="w-full h-full object-cover transition-all duration-500">
+                        <div class="absolute top-4 right-4 bg-blue-600 text-white px-3 py-1 rounded-lg text-xs font-extrabold uppercase">Premium Choice</div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="font-bold text-2xl mb-2">NB 990v5 Lifestyle</h4>
+                        <p class="text-gray-500 mb-6">Siluet premium yang memberikan kenyamanan maksimal untuk pemakaian sepanjang hari.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-green-600 font-extrabold text-2xl">Rp 4.299.000</span>
+                            <button class="bg-gray-900 text-white px-6 py-2 rounded-xl hover:bg-green-600 transition-all font-bold">Beli</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 3 -->
+                <div class="product-card group bg-gray-50 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="https://cdn.antaranews.com/cache/1200x800/2022/08/24/WhatsApp-Image-2022-08-24-at-1.24.16-PM.jpeg" alt="Sepatu New Balance 2002R Hijau Vintage" class="w-full h-full object-cover transition-all duration-500">
+                        <div class="absolute top-4 right-4 bg-red-600 text-white px-3 py-1 rounded-lg text-xs font-extrabold uppercase">Limited</div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="font-bold text-2xl mb-2">NB 2002R Vintage Green</h4>
+                        <p class="text-gray-500 mb-6">Kombinasi warna hijau klasik dengan material suede premium yang mewah.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-green-600 font-extrabold text-2xl">Rp 2.899.000</span>
+                            <button class="bg-gray-900 text-white px-6 py-2 rounded-xl hover:bg-green-600 transition-all font-bold">Beli</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 4 -->
+                <div class="product-card group bg-gray-50 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="https://getpost.id/wp-content/uploads/2023/09/original.jpg" alt="Sepatu New Balance 1906R Original" class="w-full h-full object-cover transition-all duration-500">
+                        <div class="absolute top-4 right-4 bg-orange-500 text-white px-3 py-1 rounded-lg text-xs font-extrabold uppercase">New Arrival</div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="font-bold text-2xl mb-2">NB 1906R Core Original</h4>
+                        <p class="text-gray-500 mb-6">Kualitas material terbaik dengan desain Y2K yang sedang tren di seluruh dunia.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-green-600 font-extrabold text-2xl">Rp 2.499.000</span>
+                            <button class="bg-gray-900 text-white px-6 py-2 rounded-xl hover:bg-green-600 transition-all font-bold">Beli</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 5 -->
+                <div class="product-card group bg-gray-50 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="https://www.allkpop.com/upload/2025/04/content/031658/1743713898-image.png" alt="Sepatu New Balance x IU Collaboration" class="w-full h-full object-cover transition-all duration-500">
+                        <div class="absolute top-4 right-4 bg-purple-600 text-white px-3 py-1 rounded-lg text-xs font-extrabold uppercase">Global Ambassador</div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="font-bold text-2xl mb-2">NB x IU Special Edition</h4>
+                        <p class="text-gray-500 mb-6">Koleksi spesial bersama Global Ambassador IU, menghadirkan gaya manis dan elegan.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-green-600 font-extrabold text-2xl">Rp 2.299.000</span>
+                            <button class="bg-gray-900 text-white px-6 py-2 rounded-xl hover:bg-green-600 transition-all font-bold">Beli</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 6 -->
+                <div class="product-card group bg-gray-50 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="https://hips.hearstapps.com/hmg-prod/images/%E7%9B%B8%E7%89%87-2022-7-25-%E4%B8%8B%E5%8D%888-04-22-1658750690.jpg?crop=0.502xw:1.00xh;0,0&resize=640:*" alt="Sepatu New Balance Gaya Retro Musim Panas" class="w-full h-full object-cover transition-all duration-500">
+                        <div class="absolute top-4 right-4 bg-yellow-500 text-white px-3 py-1 rounded-lg text-xs font-extrabold uppercase">Trending</div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="font-bold text-2xl mb-2">NB Retro Summer Pack</h4>
+                        <p class="text-gray-500 mb-6">Gaya klasik musim panas dengan kombinasi warna yang ceria dan material breathable.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-green-600 font-extrabold text-2xl">Rp 1.899.000</span>
+                            <button class="bg-gray-900 text-white px-6 py-2 rounded-xl hover:bg-green-600 transition-all font-bold">Beli</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daftar Harga Section dengan Background New Balance -->
+    <section id="harga" class="py-24 price-bg text-white relative">
+        <div class="max-w-5xl mx-auto px-4 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold">Daftar Harga Update</h2>
+                <p class="text-gray-300 mt-4">Katalog harga terbaru untuk koleksi premium kami.</p>
+                <div class="w-24 h-1 bg-green-500 mx-auto mt-6"></div>
+            </div>
+
+            <div class="overflow-hidden rounded-3xl border border-white/10 bg-black/40 backdrop-blur-md shadow-2xl">
+                <table class="w-full text-left">
+                    <thead class="bg-white/10 text-green-400 uppercase text-sm tracking-widest">
+                        <tr>
+                            <th class="px-8 py-5">Seri Sepatu</th>
+                            <th class="px-8 py-5">Kategori</th>
+                            <th class="px-8 py-5 text-right">Harga (IDR)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-white/10">
+                        <tr class="hover:bg-white/5 transition-all">
+                            <td class="px-8 py-5 font-bold text-gray-100">New Balance x IU Special Edition</td>
+                            <td class="px-8 py-5 text-gray-300">Collaboration</td>
+                            <td class="px-8 py-5 text-right font-bold text-green-400">2.299.000</td>
+                        </tr>
+                        <tr class="hover:bg-white/5 transition-all">
+                            <td class="px-8 py-5 font-bold text-gray-100">New Balance 990v5 Lifestyle</td>
+                            <td class="px-8 py-5 text-gray-300">Premium</td>
+                            <td class="px-8 py-5 text-right font-bold text-green-400">4.299.000</td>
+                        </tr>
+                        <tr class="hover:bg-white/5 transition-all">
+                            <td class="px-8 py-5 font-bold text-gray-100">New Balance 2002R Vintage Green</td>
+                            <td class="px-8 py-5 text-gray-300">Limited Edition</td>
+                            <td class="px-8 py-5 text-right font-bold text-green-400">2.899.000</td>
+                        </tr>
+                        <tr class="hover:bg-white/5 transition-all">
+                            <td class="px-8 py-5 font-bold text-gray-100">New Balance 574 Classic Grey</td>
+                            <td class="px-8 py-5 text-gray-300">Iconic</td>
+                            <td class="px-8 py-5 text-right font-bold text-green-400">1.299.000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-center text-gray-400 mt-8 text-sm italic">*Harga bersifat estimasi dan dapat berubah sesuai ketersediaan stok.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="kontak" class="bg-black text-white pt-24 pb-12">
+        <div class="max-w-7xl mx-auto px-4 text-center md:text-left">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+                <div class="col-span-1">
+                    <span class="text-3xl font-bold text-green-500 mb-8 block">Kurniawan Store</span>
+                    <p class="text-gray-400 leading-relaxed">Destinasi koleksi New Balance terlengkap dengan standar kualitas internasional.</p>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-8">Eksplorasi</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li><a href="#home" class="hover:text-green-500">Beranda</a></li>
+                        <li><a href="#koleksi" class="hover:text-green-500">Koleksi Terlaris</a></li>
+                        <li><a href="#harga" class="hover:text-green-500">Daftar Harga</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-8">Bantuan</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li>Hubungi Kami</li>
+                        <li>Panduan Ukuran</li>
+                        <li>Kebijakan Retur</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-8">Social</h4>
+                    <div class="flex justify-center md:justify-start space-x-5">
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-green-600 transition-all"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-green-600 transition-all"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-900 pt-10 text-center text-gray-600">
+                <p>&copy; 2024 Kurniawan Store. Originalitas adalah Prioritas.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/6281234567890" target="_blank" class="fixed bottom-10 right-10 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:bg-green-600 hover:scale-110 transition-all z-50">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+</body>
+</html>
